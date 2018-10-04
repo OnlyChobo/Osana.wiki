@@ -1,5 +1,6 @@
 # Sample State #
 
+```JS
 {
   entities: {
     teams: {
@@ -133,3 +134,5 @@
   },
   session: { currentUserId: 1 }
 }
+
+```
