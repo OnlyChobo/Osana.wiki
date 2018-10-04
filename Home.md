@@ -48,6 +48,7 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
+`name  `          | string    | not null
 `project_id  `    | string    | not null, indexed
 `order`           | string    | not null, unique
 
