@@ -25,14 +25,6 @@ column name     | data type | details
 `comment_id`      | integer   | not null, indexed
 
 
-## `passwords`
-column name     | data type | details
-----------------|-----------|-----------------------
-`id `             | integer   | not null, primary key
-`user_id  `       | string    | not null, indexed
-`bcrypt_password` | string    | not null
-
-
 ## `projects`
 column name     | data type | details
 ----------------|-----------|-----------------------
@@ -49,16 +41,6 @@ column name     | data type | details
 `name  `          | string    | not null
 `project_id  `    | string    | not null, indexed
 `order`           | string    | not null, unique
-
-
-## `sessions`
-column name     | data type | details
-----------------|-----------|-----------------------
-`id `             | integer   | not null, primary key
-`session_token  ` | string    | not null, indexed, unique
-`user_id`         | integer   | not null, indexed
-`expires_at`      | datetime  | not null
-`expired`         | boolean   |
 
 
 ## `tasks`
@@ -95,6 +77,9 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `username  `      | string    | not null, indexed, unique
+`email`           | string    | not null, indexed, unique
+`bcrypt_password` | string    | not null
+`session_token  ` | string    | not null, indexed, unique
 `role`            | string    |
 `department`      | string    |
 `pronoun`         | string    |
