@@ -29,14 +29,14 @@
       1: {
         id: 1,
         name: "section1",
-        project_id: 1,
+        projectId: 1,
         order: 1
 
       },
       2: {
         id: 2,
         name: "section2",
-        project_id: 1,
+        projectId: 1,
         order: 2
       }
     },
@@ -46,8 +46,8 @@
         name: "task1",
         order: 1,
         description: "do first step",
-        user_assigned: 1,
-        due_date: '2018/10/03',
+        userAssigned: 1,
+        dueDate: '2018/10/03',
         completed: false
       },
       2: {
@@ -55,54 +55,54 @@
         name: "task2",
         order: 2,
         description: "do second step",
-        user_assigned: 2,
-        user_completed: 1,
-        due_date: '2018/10/01',
+        userAssigned: 2,
+        userCompleted: 1,
+        dueDate: '2018/10/01',
         completed: true
       }
     },
     comments: {
       1: {
         id: 1,
-        task_id: 1,
+        taskId: 1,
         body: "nice task",
-        user_id: 2
+        userId: 2
       }
     },
     favourites: {
       1: {
         id: 1,
-        user_id: 1,
-        project_id: 1
+        userId: 1,
+        projectId: 1
       },
       2: {
         id: 2,
-        user_id: 1,
-        project_id: 2
+        userId: 1,
+        projectId: 2
       }
     },
     likes: {
       1: {
         id: 1,
-        user_id: 1,
-        comment_id: 1
+        userId: 1,
+        commentId: 1
       },
       2: {
         id: 2,
-        user_id: 2,
-        comment_id: 1
+        userId: 2,
+        commentId: 1
       }
     },
-    team_memberships: {
+    teamMemberships: {
       1: {
         id: 1,
-        team_id: 1,
-        user_id: 1
+        teamId: 1,
+        userId: 1
       },
       2: {
         id: 2,
-        team_id: 1,
-        user_id: 2
+        teamId: 1,
+        userId: 2
       }
     }
     users: {
@@ -112,8 +112,8 @@
         role: "",
         department: "",
         pronoun: "",
-        about_me: "",
-        vacation_ind: false
+        aboutMe: "",
+        vacationInd: false
       },
       2: {
         id: 2,
@@ -121,8 +121,8 @@
         role: "",
         department: "",
         pronoun: "",
-        about_me: "",
-        vacation_ind: false
+        aboutMe: "",
+        vacationInd: false
       }
     }
   },
