@@ -3,7 +3,7 @@
 
 ## API Endpoints
 ### `users`
-* `GET /api/users` - returns the user information of displayed chirps and for the User Search feature
+* `GET /api/users` - returns the user information
 * `POST /api/users` - sign up
 
 ### `session`
@@ -21,27 +21,23 @@
 * `GET /api/comments` - returns relevant comments (filtered by data/params)
 * `POST /api/comments` - creates a comment
 * `PATCH /api/comments/:id` - edit a comment
-* `DELETE /api/comments/:id` - remove a comment
 
 ### `projects`
 * `GET /api/projects` - returns relevant projects (filtered by data/params)
 * `GET /api/projects/:id` - returns project
 * `POST /api/projects` - creates a project
 * `PATCH /api/projects/:id` - edit a project
-* `DELETE /api/projects/:id` - remove a project
 
 ### `sections`
 * `GET /api/sections` - returns relevant sections (filtered by data/params)
 * `POST /api/sections` - creates a section
 * `PATCH /api/sections/:id` - edit a section
-* `DELETE /api/sections/:id` - remove a section
 
 ### `tasks`
 * `GET /api/tasks` - returns relevant tasks (filtered by data/params)
 * `GET /api/tasks/:id` - returns task
 * `POST /api/tasks` - creates a task
 * `PATCH /api/tasks/:id` - edit a task
-* `DELETE /api/tasks/:id` - remove a task
 
 ### `favourites`
 * `GET /api/favourites` - returns relevant favourites (filtered by data/params)
